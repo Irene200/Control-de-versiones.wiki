@@ -113,4 +113,5 @@ La copia de trabajo es la copia local de los datos de un repositorio, en un mome
 
 Significa permitir los últimos cambios (commits) para resolver las fallas a resolver en una entrega (suspender) y suspender cualquier otro cambio antes de una entrega, con el fin de obtener una versión consistente. Si no se congela el repositorio, un programa podría comenzar a resolver una falla cuya resolución no está prevista y cuya solución dé lugar a efectos colaterales imprevistos.
 
+
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.opentix.es%2Fsistema-de-control-de-versiones%2F&psig=AOvVaw3j58N8vWo7azVUqA0YSrTS&ust=1589130215693000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNioq8Shp-kCFQAAAAAdAAAAABAO)
