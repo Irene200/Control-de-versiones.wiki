@@ -1,6 +1,6 @@
 **¿Qué es control de versiones?** El control de versiones es un sistema que registra los cambios realizados sobre un archivo o conjunto de archivos a lo largo del tiempo de tal manera que sea posible recuperar versiones específicas más adelante
 
-_Características_
+ _Características_
 Un sistema de control de versiones debe proporcionar:
 -Mecanismo de almacenamiento de los elementos que deba gestionar
 -Posibilidad de realizar cambios sobre los elementos almacenados 
